@@ -1,0 +1,9 @@
+Round 7 - Loss: 1.4924, Accuracy: 0.5158
+Round 8 - Loss: 1.3718, Accuracy: 0.5442
+Round 9 - Loss: 1.2848, Accuracy: 0.5642
+Round 10 - Loss: 1.2220, Accuracy: 0.5933
+Round 11 - Loss: 1.1759, Accuracy: 0.6000
+Round 12 - Loss: 1.1414, Accuracy: 0.6167
+Round 13 - Loss: 1.1148, Accuracy: 0.6175
+Round 14 - Loss: 1.0938, Accuracy: 0.6192
+Round 15 - Loss: 1.0771, Accuracy: 0.6242

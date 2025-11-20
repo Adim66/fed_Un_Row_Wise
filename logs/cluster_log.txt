@@ -1,0 +1,158 @@
+
+=== Round 2 ===
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.27, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.14, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.05, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.08, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.04, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.26, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.36, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.80, LK=2, NumSlices=2
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.75, LK=2, NumSlices=1
+
+=== Round 3 ===
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.13, LK=2, NumSlices=1
+Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.27, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.37, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.58, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.68, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.69, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.96, LK=2, NumSlices=2
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.91, LK=2, NumSlices=2
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.98, LK=2, NumSlices=2
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.67, LK=2, NumSlices=1
+
+=== Round 4 ===
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.02, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.10, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.31, LK=2, NumSlices=1
+Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.29, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.62, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.36, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.70, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.75, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.88, LK=2, NumSlices=2
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.85, LK=2, NumSlices=2
+
+=== Round 5 ===
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.22, LK=2, NumSlices=1
+Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.18, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.49, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.52, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.64, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.96, LK=2, NumSlices=2
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.81, LK=2, NumSlices=2
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.96, LK=2, NumSlices=2
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.80, LK=2, NumSlices=2
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.94, LK=2, NumSlices=2
+
+=== Round 6 ===
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.02, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.04, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.23, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.13, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.06, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.04, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.37, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.61, LK=2, NumSlices=1
+Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.38, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.83, LK=2, NumSlices=2
+
+=== Round 7 ===
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 8 ===
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 9 ===
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 10 ===
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 11 ===
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 12 ===
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 13 ===
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 14 ===
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1
+
+=== Round 15 ===
+Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, LK=2, NumSlices=1
+Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, LK=2, NumSlices=1
+Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, LK=2, NumSlices=1
+Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, LK=2, NumSlices=1
+Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, LK=2, NumSlices=1
+Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, LK=2, NumSlices=1
+Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, LK=2, NumSlices=1
+Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, LK=2, NumSlices=1
+Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, LK=1, NumSlices=1

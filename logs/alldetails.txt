@@ -1,0 +1,199 @@
+
+=== Round 2 ===
+Cluster 0: cos=-1.0000
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.04, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.27, lk=2, Sub-Indices: 0
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.14, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.26, lk=2, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.08, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.05, lk=2, Sub-Indices: 0
+Cluster 2: cos=-1.0000
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.75, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.80, lk=2, Sub-Indices: 1
+Cluster 1: cos=-1.0000
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.36, lk=2, Sub-Indices: 0
+
+=== Round 3 ===
+Cluster 0: cos=0.9925
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.13, lk=2, Sub-Indices: 0
+  Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.27, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9979
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.96, lk=2, Sub-Indices: 1
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.69, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.98, lk=2, Sub-Indices: 1
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.67, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.68, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.91, lk=2, Sub-Indices: 1
+Cluster 1: cos=0.9925
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.37, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.58, lk=2, Sub-Indices: 0
+
+=== Round 4 ===
+Cluster 0: cos=0.9988
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.31, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.10, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.02, lk=2, Sub-Indices: 0
+  Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.29, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9988
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.62, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.36, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9992
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.75, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.85, lk=2, Sub-Indices: 1
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.70, lk=2, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.88, lk=2, Sub-Indices: 1
+
+=== Round 5 ===
+Cluster 0: cos=0.9991
+  Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.18, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.22, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9991
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.64, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.52, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.49, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9990
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.96, lk=2, Sub-Indices: 1
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.80, lk=2, Sub-Indices: 1
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.96, lk=2, Sub-Indices: 1
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.94, lk=2, Sub-Indices: 1
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.81, lk=2, Sub-Indices: 1
+
+=== Round 6 ===
+Cluster 0: cos=0.9990
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 0.23, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 0.04, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 0.02, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 0.13, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 0.06, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 0.04, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9990
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 0.61, lk=2, Sub-Indices: 0
+  Client 09e40726729a4346a36b6e2cb85be5c9, Budget: 0.38, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 0.37, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9988
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 0.83, lk=2, Sub-Indices: 1
+
+=== Round 7 ===
+Cluster 0: cos=0.9992
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9995
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9992
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 8 ===
+Cluster 1: cos=0.9994
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 0: cos=0.9994
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9996
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 9 ===
+Cluster 0: cos=0.9996
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9998
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+Cluster 1: cos=0.9996
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 10 ===
+Cluster 0: cos=0.9997
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9998
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 11 ===
+Cluster 1: cos=0.9998
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 0: cos=0.9998
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9999
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 12 ===
+Cluster 0: cos=0.9999
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=0.9999
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9999
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 13 ===
+Cluster 0: cos=0.9999
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=1.0000
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+Cluster 1: cos=0.9999
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 14 ===
+Cluster 2: cos=0.9999
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9999
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 0: cos=0.9999
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+
+=== Round 15 ===
+Cluster 0: cos=0.9999
+  Client cc2c041b6aab4cf28a2e98a5f80fc913, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client cfd3d2f0f24e497db6cfd80f34e9baab, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 4af3b7baeb7e44c2bf72c0dcd942b30d, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 1: cos=0.9999
+  Client 8289df7151f5474a912835b6b5a4019e, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 7f405b1eb9044ff2bfc1397299f3c0f1, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 741acb3b5d5f45cb9d38d657019b2c03, Budget: 1.00, lk=2, Sub-Indices: 0
+Cluster 2: cos=1.0000
+  Client 447ffb85513644f49b70ef0033f1c1fd, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 660e5a67d6d8413abfad887570a443a9, Budget: 1.00, lk=2, Sub-Indices: 0
+  Client 68c07fa464fc4796a97719fce5283b61, Budget: 1.00, lk=1, Sub-Indices: 0
